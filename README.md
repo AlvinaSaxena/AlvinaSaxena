@@ -1,214 +1,153 @@
 <div align="center">
 
-# 💜 Hi there! 👋 I'm Alvina Saxena
+# 👋 Hi, I'm Alvina Saxena!
 
-### 🚀 Software Engineer | Salesforce Developer | Cloud & AI Enthusiast
+### 💜 Salesforce Developer | AI & Machine Learning Developer | Software Engineer
 
-☁️ Building innovative solutions with Salesforce Technologies
+**Building cloud applications and intelligent systems, from Salesforce customer experiences to computer vision and NLP.**
 
-💜 Passionate about Development, Automation & Artificial Intelligence
-
-✨ Learning • Building • Growing ✨
+[![GitHub](https://img.shields.io/badge/GitHub-AlvinaSaxena-181717?style=for-the-badge&logo=github)](https://github.com/AlvinaSaxena)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alvina-saxena-595921286/)
+[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvinasaxena@gmail.com)
 
 </div>
 
 ---
 
-## 👩‍💻 Who Am I?
+## 👩‍💻 About Me
 
-I'm a Software Engineer with hands-on experience in Salesforce
-Development, Lightning Web Components, Apex Programming,
-and Experience Cloud.
+I'm a **Computer Science graduate** and software engineer with practical experience in **Salesforce development** and **Artificial Intelligence & Machine Learning**. I build Salesforce applications with **Apex, Lightning Web Components, Experience Cloud, SOQL, and Flows**, and AI solutions with **Python, computer vision, NLP, OCR, deep learning, and Flask**.
 
-I enjoy building real-world applications, solving technical
-challenges, and exploring emerging technologies.
-
-- 💼 Software Engineer specializing in Salesforce Development
-- ☁️ Passionate about Salesforce CRM and Cloud Technologies
-- 💻 Experienced in Apex, LWC, SOQL, and Salesforce Flows
-- 🌐 Developed customer portals using Experience Cloud
-- 🚀 Built Salesforce applications from scratch
-- 🤖 Exploring Salesforce Agentforce and Data 360
-- 🎯 Focused on growing as a Salesforce Developer
+- ☁️ **Salesforce Developer at Capgemini** (June 2026–present), working on customer-facing applications, backend logic, data security, and automation.
+- 🤖 **Former AI Project Intern at Infosys Springboard** (November 2024–January 2025), where I developed an AI-based document verification application.
+- 🎓 **B.Tech in Computer Science**, Lakshmi Narain College of Technology, Bhopal (CGPA: 8.61/10).
+- 🎯 Interested in building reliable, user-friendly software that combines cloud platforms and intelligent automation.
 
 ---
 
-## 🌟 A Little More About Me
+## ✨ A Little More About Me
 
-### 🔭 I'm Currently Working On
-- Enhancing my Salesforce development projects
-- Building reusable Lightning Web Components
-- Improving Apex development and automation skills
-- Expanding my Salesforce GitHub portfolio
-
-### 🌱 I'm Currently Learning
-- Salesforce Agentforce
-- Salesforce Data 360
-- Advanced Apex Programming
-- Lightning Web Components
-- Salesforce Integrations
-- AI-powered development tools
-
-### 👯 I'm Looking to Collaborate On
-- Salesforce development projects
-- Lightning Web Components
-- Salesforce automation solutions
-- Experience Cloud applications
-- Open-source Salesforce projects
-
-### 🤔 I'm Looking for Help With
-- Advanced Salesforce architecture
-- Apex design patterns and best practices
-- Salesforce integration techniques
-- Scalable enterprise application development
-
-### 💬 Ask Me About
-- Salesforce Development
-- Apex Programming
-- Lightning Web Components
-- Experience Cloud
-- Salesforce Flows
-- Custom Objects and Relationships
-- Salesforce CLI and VS Code
-
-### 📫 How to Reach Me
-- 💻 GitHub: [AlvinaSaxena](https://github.com/AlvinaSaxena)
-- 🤝 Open to connecting with Salesforce developers
-
-### 😄 Pronouns
-- Not specified
-
-### ⚡ Fun Fact
-I enjoy transforming ideas into functional Salesforce
-applications and designing visually appealing customer portals!
+- 🔭 **I'm currently working on:** Salesforce Vehicle Management features and strengthening my portfolio of AI/ML and Salesforce projects.
+- 🌱 **I'm currently learning:** Salesforce Agentforce, Data 360, advanced Apex, model integration, and generative AI.
+- 👯 **I'm looking to collaborate on:** Salesforce applications, Python/Flask projects, NLP, computer vision, and practical AI automation.
+- 🤔 **I'm looking for help with:** Scalable Salesforce integrations, AI model deployment, and production-ready application architecture.
+- 💬 **Ask me about:** LWC, Apex, Experience Cloud, SOQL, Salesforce Flows, Python, OCR, YOLO, BERT, and Flask.
+- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/alvina-saxena-595921286/) · [Email](mailto:alvinasaxena@gmail.com) · [GitHub](https://github.com/AlvinaSaxena)
+- 😄 **Pronouns:** Optional; add your preference if you'd like to share it.
+- ⚡ **Fun fact:** I enjoy both crafting Salesforce customer portals and teaching AI models to understand documents and images.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### ☁️ Salesforce Technologies
+<table>
+<tr><th align="left">☁️ Salesforce & Cloud Development</th><th align="left">🤖 AI, ML & Data</th></tr>
+<tr><td valign="top">
 
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge)
-![LWC](https://img.shields.io/badge/LWC-0176D3?style=for-the-badge)
-![SOQL](https://img.shields.io/badge/SOQL-00A1E0?style=for-the-badge)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![Apex](https://img.shields.io/badge/Apex-0176D3?style=flat-square)
+![LWC](https://img.shields.io/badge/LWC-0176D3?style=flat-square)
 
-- Apex Programming
-- Lightning Web Components
-- SOQL & SOSL
-- Salesforce Flows
-- Experience Cloud
-- Custom Objects and Fields
-- Validation Rules
-- Approval Processes
-- Salesforce CLI
+- Experience Cloud, SOQL
+- Salesforce Flows & automation
+- Custom objects and relationships
+- Profiles, permission sets & data security
+- Salesforce administration
 
-### 💻 Programming Languages
+</td><td valign="top">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-### 🔧 Development Tools
+- Machine learning & deep learning
+- NLP, OCR, computer vision
+- YOLO, BERT, DeiT, EasyOCR
+- NumPy, Pandas, OpenCV, Matplotlib
+- Classification, regression, model integration
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+</td></tr>
+</table>
 
-- Visual Studio Code
-- Git & GitHub
-- Salesforce Developer Console
-- Salesforce CLI
-- Salesforce Setup
-- Agentforce Vibes
+**Other skills:** Java, JavaScript, SQL, MySQL, OOP, data structures and algorithms, Git, GitHub, VS Code, Jupyter Notebook.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🚗 Salesforce Vehicle Management System
+### ☁️ Salesforce Projects
 
-A Salesforce-based Vehicle Management application developed
-using Apex, Lightning Web Components, and Experience Cloud.
+#### 🚗 Vehicle Management System
+Salesforce application featuring a customer-facing **Experience Cloud** portal, reusable **LWCs**, **Apex** backend logic, Salesforce security, and automation.
 
-**✨ Key Features**
-- Customer registration using LWC
-- Automated Account and Contact creation
-- Experience Cloud customer portal
-- Vehicle management interface
-- Customer case management
-- Custom responsive UI
+**Tech:** Apex · LWC · Experience Cloud · SOQL · Salesforce Flows
 
-**🛠️ Technologies Used**
+**Demo:** Website walkthrough coming soon.  
+**Code:** Add your published repository link here.
 
-| Layer | Technology |
-|-------|------------|
-| Frontend | LWC, HTML, CSS, JavaScript |
-| Backend | Salesforce Apex |
-| Database | Salesforce Objects |
-| Portal | Experience Cloud |
-| Queries | SOQL |
+#### 🛍️ Cosmetic Shop Application
+Salesforce e-commerce app with **product search and filtering, shopping cart, checkout, order history, and inventory management**.
 
-🎥 **Project Demonstration:** Coming Soon
+**Tech:** Apex · LWC · SOQL · Custom Objects
 
----
+#### 🍱 Smart Khana
+Salesforce food ordering and meal management app with **Flows, approval processes, validation rules, reports, and dashboards**.
 
-### 👥 Salesforce Recruitment Management System
+**Tech:** Apex · SOQL · Salesforce Flows · Lightning Experience
 
-A Salesforce application designed to streamline recruitment
-processes through custom objects, automation, and data management.
+### 🤖 AI & Machine Learning Projects
 
-**✨ Key Features**
-- Candidate Management
-- Position Management
-- Job Application Tracking
-- Custom Object Relationships
-- Validation Rules
-- Salesforce Automation
+#### 🛡️ AI-Based Document Verification System
+Document verification application using **YOLO-based classification/detection, EasyOCR, image processing, and Flask** to classify documents, detect fields, extract text, and flag potentially invalid documents.
 
-**🛠️ Technologies Used**
+**Tech:** Python · YOLO · EasyOCR · OpenCV · Flask  
+**Impact:** Estimated **80% reduction** in manual document verification processing time (project estimate).  
+**Code:** [AI-Based Fraud Management System](https://github.com/AlvinaSaxena/AI-Based-Fraud-Management-System)
 
-| Layer | Technology |
-|-------|------------|
-| Backend | Apex |
-| Database | Salesforce Objects |
-| Automation | Salesforce Flows |
-| Queries | SOQL |
-| Development | Salesforce CLI, VS Code |
+#### 🧠 AI Content Detection System
+Contributed to a system for detecting AI-generated **text and images**, integrating **BERT** and **DeiT** prediction models with a Flask backend.
+
+**Tech:** Python · BERT · DeiT · Deep Learning · Flask
 
 ---
 
-## 📚 Currently Exploring
+## 🏅 Certifications & Training
 
-🤖 Salesforce Agentforce
+- Salesforce Certified Platform Developer
+- Claude Certified Associate
+- Salesforce Developer with Agentblazer Champion
+- AI Project Intern Certificate — Infosys Springboard
+- Introduction to Data Science
+- Google Cloud Gen AI Campaign 2024
 
-☁️ Salesforce Data 360
+## 🏆 Achievements
 
-⚡ Advanced Apex Development
-
-🌐 Lightning Web Components
-
-🔄 Salesforce Integration Concepts
+- Winner of **Idea Presentation Competition 2024**, Department of AI and ML, LNCT Bhopal
+- Cisco virtual internship in Cybersecurity
+- TechnoHacks virtual internship in Python Development
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
-![Alvina's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlvinaSaxena&show_icons=true&theme=tokyonight)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=AlvinaSaxena&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlvinaSaxena&layout=compact&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlvinaSaxena&layout=compact&theme=tokyonight)
 
 </div>
 
----
+> These cards are provided by a third-party service and may occasionally be unavailable.
 
-## 🤝 Connect With Me
+---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-AlvinaSaxena-181717?style=for-the-badge&logo=github)](https://github.com/AlvinaSaxena)
+### 💜 Cloud Development × Artificial Intelligence
 
-💜 Let's connect, collaborate, and build innovative
+**Learning · Building · Growing**
+
+Thanks for visiting my profile!
+
+</div>
